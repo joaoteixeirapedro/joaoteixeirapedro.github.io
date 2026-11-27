@@ -1,0 +1,132 @@
+/* Mobile first: single-column defaults in style.css. */
+
+/* Opt into menu states only after initialization. The button precedes its links
+   in the DOM, so Tab enters navigation immediately after opening the menu. */
+@media (max-width: 47.999rem) {
+  .js-menu-ready {
+    --anchor-offset: 6rem;
+  }
+  .js-menu-ready .menu-toggle[aria-expanded="false"] ~ .main-navigation {
+    display: none;
+  }
+  .js-menu-ready .menu-toggle[aria-expanded="true"] ~ .main-navigation {
+    display: block;
+  }
+}
+
+/* 768px: tablet — two-column grids and a separate navigation row. */
+@media (min-width: 48rem) {
+  :root {
+    --anchor-offset: 11rem;
+  }
+  .navigation-list {
+    justify-content: space-between;
+    gap: var(--space-2) var(--space-6);
+  }
+  .menu-toggle {
+    display: none;
+  }
+  .hero {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+  .hero-portrait {
+    justify-self: end;
+  }
+  .skills-grid, .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .education-content {
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  }
+  .site-footer > p:first-child {
+    flex: 1 1 auto;
+  }
+  .site-footer > p:nth-child(2) {
+    order: 4;
+  }
+}
+
+/* 1024px: desktop — editorial columns, compact header and featured project. */
+@media (min-width: 64rem) {
+  :root {
+    --anchor-offset: 7rem;
+  }
+  .header-inner {
+    min-height: 5rem;
+    gap: var(--space-3) var(--space-6);
+    padding-block: var(--space-2);
+  }
+  .main-navigation {
+    order: 0;
+    width: auto;
+    margin-left: auto;
+  }
+  .site-brand {
+    margin-right: 0;
+  }
+  .navigation-list {
+    gap: var(--space-6);
+  }
+  .hero {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: var(--space-16);
+  }
+  .about, .experience, .education, .contact {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: var(--space-16);
+    align-items: start;
+  }
+  .about .section-header, .experience .section-header, .education .section-header {
+    margin-bottom: 0;
+  }
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--space-8);
+    row-gap: var(--space-12);
+  }
+  .project-card-featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+  .project-card-featured .project-visual {
+    align-self: start;
+    border-right: 1px solid var(--color-border);
+    border-bottom: 0;
+    border-radius: var(--radius-medium) 0 0 0;
+  }
+  .project-card-featured .project-info {
+    padding: var(--space-8);
+  }
+  .experience-item h3 {
+    max-width: none;
+  }
+  .contact {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .contact-intro {
+    padding-right: var(--space-8);
+  }
+}
+
+/* A wrapped sticky header must not cover content on short displays. */
+@media (max-height: 32rem) {
+  :root {
+    --anchor-offset: 1.5rem;
+  }
+  .site-header {
+    position: static;
+  }
+}
+
+/* Respect motion preferences without delaying access to content. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0s !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">João Pedro Teixeira | Estudante de Engenharia de Software</title>
+    <meta name="description" content="Portfólio de João Pedro Teixeira, estudante de Engenharia de Software na UDF. Projetos, estudos e trajetória profissional em Brasília, Brasil." data-i18n-content="meta.description">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://joaoteixeirapedro.github.io/">
+    <meta property="og:url" content="https://joaoteixeirapedro.github.io/">
+    <meta property="og:image" content="https://joaoteixeirapedro.github.io/images/profile.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="560">
+    <meta property="og:image:height" content="820">
+    <meta property="og:image:alt" content="João Pedro Teixeira">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="João Pedro Teixeira | Portfólio" data-i18n-content="meta.ogTitle">
+    <meta property="og:description" content="Conheça os projetos, estudos e a trajetória de João Pedro Teixeira, estudante de Engenharia de Software." data-i18n-content="meta.ogDescription">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script src="js/translations.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="accessibility.skipLink">Ir para o conteúdo principal</a>
+    <header id="header" class="site-header">
+      <div class="header-inner">
+        <a class="site-brand" href="#home" aria-label="JP. — João Pedro Teixeira — início" data-i18n-aria-label="header.brandLabel">JP.</a>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-controls="main-navigation" aria-expanded="true" aria-label="Abrir menu de navegação" data-i18n-aria-label="nav.openMenu" disabled><span class="menu-icon" aria-hidden="true"></span><span data-i18n="nav.menuButton">Menu</span></button>
+        <nav id="main-navigation" class="main-navigation" aria-label="Navegação principal" data-i18n-aria-label="nav.label">
+          <ul class="navigation-list">
+            <li><a data-i18n="nav.about" href="#about" class="navigation-link">Sobre</a></li>
+            <li><a data-i18n="nav.skills" href="#skills" class="navigation-link">Tecnologias</a></li>
+            <li><a data-i18n="nav.projects" href="#projects" class="navigation-link">Projetos</a></li>
+            <li><a data-i18n="nav.experience" href="#experience" class="navigation-link">Experiência</a></li>
+            <li><a data-i18n="nav.education" href="#education" class="navigation-link">Formação</a></li>
+            <li><a data-i18n="nav.contact" href="#contact" class="navigation-link">Contato</a></li>
+          </ul>
+        </nav>
+        <!-- JavaScript habilita os controles; sem scripts, a navegação fica aberta. -->
+        <div aria-describedby="header-feature-note" class="language-switcher" role="group" aria-label="Idioma" data-i18n-aria-label="language.label" data-language-switcher>
+          <button type="button" lang="pt-BR" data-language="pt-BR" aria-pressed="true" disabled aria-label="PT — Português — idioma atual" data-i18n-aria-label="language.ptLabel">PT</button>
+          <button type="button" lang="en" data-language="en" aria-pressed="false" disabled aria-label="EN — Mudar para inglês — exige JavaScript" data-i18n-aria-label="language.enLabel">EN</button>
+        </div>
+
+        <p id="header-feature-note" class="feature-note" data-i18n="header.featureNote">A seleção de idioma e o menu compacto exigem JavaScript. A navegação está disponível abaixo.</p>
+      </div>
+    </header>
+    <!-- Initialize the existing header before the main content can paint and shift.
+         Remaining features wait for DOMContentLoaded and the deferred dictionary. -->
+    <script src="js/main.js"></script>
+
+    <main id="main-content" tabindex="-1">
+      <section id="home" class="hero section" aria-labelledby="hero-title">
+        <div class="hero-content" data-reveal>
+          <p class="availability" data-i18n="hero.availability">Disponível para oportunidades de estágio</p>
+          <p class="hero-greeting" data-i18n="hero.greeting">Olá, eu sou</p>
+          <h1 id="hero-title">João Pedro Teixeira.</h1>
+          <p class="hero-role" data-i18n="hero.role">Estudante de Engenharia de Software</p>
+          <p class="hero-description" data-i18n="hero.description">Estudante de Engenharia de Software na UDF, com interesse em desenvolvimento de aplicações, engenharia de software e inteligência artificial. Busco transformar conhecimento teórico em projetos práticos, desenvolvendo soluções funcionais, acessíveis e bem documentadas.</p>
+          <ul class="hero-details">
+            <li data-i18n="hero.location">Brasília, Brasil</li>
+            <li data-i18n="hero.english">Inglês C1 — Avançado</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n="hero.projectsButton">Conhecer projetos</a>
+            <a class="button button-secondary" href="assets/resume-pt.pdf" download="curriculo-joao-pedro-pt.pdf" hreflang="pt-BR" type="application/pdf" data-resume-link data-i18n="hero.resumeButton">Baixar currículo em português (PDF)</a>
+          </div>
+          <ul class="social-links">
+            <li><a href="https://github.com/joaoteixeirapedro" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/joãopedroteixeira002/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+        <figure class="hero-portrait" data-reveal>
+          <img src="images/profile.webp" width="560" height="820" fetchpriority="high" decoding="async" alt="João Pedro Teixeira, sorrindo, de óculos e terno, em um jardim." data-i18n-alt="hero.photoAlt">
+        </figure>
+      </section>
+
+      <section id="about" class="section about" aria-labelledby="about-title" data-reveal>
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="about.eyebrow">Perfil</p>
+          <h2 id="about-title" data-i18n="about.title">Sobre mim</h2>
+        </div>
+        <div class="about-copy">
+          <p data-i18n="about.introduction">Sou João Pedro de Sousa Correa Teixeira, estudante de Engenharia de Software no Centro Universitário do Distrito Federal — UDF, com graduação iniciada em 2026. Tenho interesse em desenvolvimento frontend e backend, dados e inteligência artificial.</p>
+          <p data-i18n="about.studies">Estudo programação, bancos de dados e ferramentas de desenvolvimento e busco aplicar os conhecimentos acadêmicos em projetos práticos, com atenção à documentação, aos requisitos e à experiência de quem utiliza cada solução.</p>
+          <p data-i18n="about.communication">Minha experiência como intérprete médico em português e inglês envolve comunicação técnica e resolução de problemas em tempo real. Busco uma oportunidade de estágio para ampliar minha experiência prática e contribuir com equipes de tecnologia.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills" aria-labelledby="skills-title" data-reveal>
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="skills.eyebrow">Conhecimentos em prática</p>
+          <h2 id="skills-title" data-i18n="skills.title">Tecnologias e competências</h2>
+          <p data-i18n="skills.description">Tecnologias e conhecimentos utilizados em estudos e projetos, em desenvolvimento contínuo.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group" aria-labelledby="skills-frontend-title">
+            <h3 data-i18n="skills.frontend.title" id="skills-frontend-title">Frontend</h3>
+            <ul class="technology-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Tailwind CSS</li>
+            </ul>
+          </article>
+          <article class="skill-group" aria-labelledby="skills-programming-title">
+            <h3 data-i18n="skills.programming.title" id="skills-programming-title">Programação e dados</h3>
+            <ul class="technology-list">
+              <li>Python</li>
+              <li>C</li>
+              <li>SQL</li>
+              <li data-i18n="skills.programming.logic">Lógica de programação</li>
+            </ul>
+          </article>
+          <article class="skill-group" aria-labelledby="skills-tools-title">
+            <h3 data-i18n="skills.tools.title" id="skills-tools-title">Ferramentas de desenvolvimento</h3>
+            <ul class="technology-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Linux</li>
+              <li>Bash</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+          <article class="skill-group" aria-labelledby="skills-engineering-title">
+            <h3 data-i18n="skills.engineering.title" id="skills-engineering-title">Engenharia de Software</h3>
+            <ul class="technology-list">
+              <li>UML</li>
+              <li data-i18n="skills.engineering.elicitation">Levantamento de requisitos</li>
+              <li data-i18n="skills.engineering.documentation">Documentação de requisitos</li>
+              <li data-i18n="skills.engineering.agile">Metodologias ágeis</li>
+              <li data-i18n="skills.engineering.stories">Histórias de usuário</li>
+            </ul>
+          </article>
+          <article class="skill-group" aria-labelledby="skills-design-title">
+            <h3 data-i18n="skills.design.title" id="skills-design-title">Design e UX</h3>
+            <ul class="technology-list">
+              <li>Figma</li>
+              <li>Miro</li>
+              <li>Draw.io</li>
+              <li data-i18n="skills.design.prototyping">Prototipação</li>
+              <li data-i18n="skills.design.usability">Testes de usabilidade</li>
+            </ul>
+          </article>
+          <article class="skill-group" aria-labelledby="skills-ai-title">
+            <h3 data-i18n="skills.ai.title" id="skills-ai-title">Inteligência Artificial</h3>
+            <ul class="technology-list">
+              <li data-i18n="skills.ai.prompt">Engenharia de prompt</li>
+              <li data-i18n="skills.ai.generative">IA generativa</li>
+              <li data-i18n="skills.ai.assisted">Programação assistida por IA</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects" aria-labelledby="projects-title">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="projects.eyebrow">Trabalhos e estudos</p>
+          <h2 id="projects-title" data-i18n="projects.title">Projetos selecionados</h2>
+          <p data-i18n="projects.description">Projetos de desenvolvimento, trabalhos acadêmicos e estudos independentes.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filtrar projetos por categoria" data-i18n-aria-label="projects.filterLabel" aria-describedby="filter-note" data-project-filters>
+          <button data-i18n="projects.filters.all" type="button" data-filter="all" aria-pressed="true" disabled>Todos</button>
+          <button data-i18n="projects.filters.web" type="button" data-filter="web" aria-pressed="false" disabled>Desenvolvimento Web</button>
+          <button data-i18n="projects.filters.software-ux" type="button" data-filter="software-ux" aria-pressed="false" disabled>Engenharia de Software e UX</button>
+          <button data-i18n="projects.filters.tools" type="button" data-filter="tools" aria-pressed="false" disabled>Ferramentas</button>
+          <button data-i18n="projects.filters.studies-ai" type="button" data-filter="studies-ai" aria-pressed="false" disabled>Estudos e IA</button>
+        </div>
+        <p id="filter-note" data-i18n="projects.filterNote">Todos os projetos estão disponíveis abaixo. Os filtros exigem JavaScript.</p>
+        <p id="projects-status" class="projects-status" role="status" aria-live="polite" aria-atomic="true" data-project-status></p>
+        <p class="projects-empty" data-project-empty data-i18n="projects.empty" hidden>Nenhum projeto nesta categoria.</p>
+        <div class="projects-grid" data-project-list>
+          <article id="project-kurio" class="project-card project-card-featured" data-category="web" data-featured="true" aria-labelledby="project-kurio-title" data-reveal>
+            <figure class="project-visual" data-project-visual="kurio">
+              <img src="images/projects/kurio-home.webp" width="1440" height="1200" loading="lazy" decoding="async" alt="Recorte da captura real do Kurio com o hero e o catálogo de NFTs." data-i18n-alt="projects.kurio.imageAlt">
+              <figcaption data-i18n="projects.kurio.visualPlaceholder">Captura real do Kurio · recorte do catálogo desktop.</figcaption>
+            </figure>
+            <div class="project-info">
+              <p data-i18n="projects.kurio.featured" class="project-badge">Projeto em destaque</p>
+              <h3 data-i18n="projects.kurio.title" id="project-kurio-title">Kurio: NFT Marketplace</h3>
+              <p data-i18n="projects.kurio.category" class="project-category">Desenvolvimento Web</p>
+
+              <p data-i18n="projects.kurio.description">Marketplace de NFTs desenvolvido para um desafio técnico de frontend da Jungle Gaming. Possui catálogo, busca, filtros, favoritos, carrinho persistente, checkout simulado, integração com APIs simuladas e testes automatizados.</p>
+              <p data-i18n="projects.kurio.simulationNote" class="project-note">Pagamentos, contas e conexões de carteira são simulados.</p>
+              <h4 data-i18n="projects.kurio.technologiesTitle">Tecnologias e competências</h4>
+              <ul class="technology-list">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>TanStack Router</li>
+                <li>TanStack Query</li>
+                <li>Axios</li>
+                <li>Tailwind CSS</li>
+                <li>MSW</li>
+                <li>Playwright</li>
+              </ul>
+              <ul class="project-links">
+                <li><a data-i18n="projects.kurio.repositoryLink" href="https://github.com/joaoteixeirapedro/jungle-nft-marketplace" target="_blank" rel="noopener noreferrer">Ver repositório de Kurio: NFT Marketplace</a></li>
+                <li><a data-i18n="projects.kurio.demoLink" href="https://jungle-nft-marketplace-xi.vercel.app" target="_blank" rel="noopener noreferrer">Abrir demonstração de Kurio: NFT Marketplace</a></li>
+              </ul>
+            </div>
+          </article>
+          <article id="project-ccu" class="project-card" data-category="web" aria-labelledby="project-ccu-title" data-reveal>
+            <h3 data-i18n="projects.ccu.title" id="project-ccu-title">Site institucional CCU</h3>
+            <p data-i18n="projects.ccu.category" class="project-category">Desenvolvimento Web</p>
+            <figure class="project-visual" data-project-visual="ccu">
+              <img src="images/projects/ccu-reference.webp" width="264" height="211" loading="lazy" decoding="async" alt="Recorte da referência visual do CCU disponível no repositório do projeto." data-i18n-alt="projects.ccu.imageAlt">
+              <figcaption data-i18n="projects.ccu.visualPlaceholder">Referência visual do repositório CCU · recorte de screen.png.</figcaption>
+            </figure>
+            <p data-i18n="projects.ccu.description">Site institucional desenvolvido para apresentar informações sobre a organização, suas atividades, calendário, localização e canais de contato.</p>
+            <h4 data-i18n="projects.ccu.technologiesTitle">Tecnologias e competências</h4>
+            <p data-i18n="projects.ccu.technologiesPending">HTML, CSS, JavaScript e Tailwind CSS.</p>
+            <ul class="project-links">
+              <li><a data-i18n="projects.ccu.repositoryLink" href="https://github.com/joaoteixeirapedro/Comunidade-Crista-Umbandista.html" target="_blank" rel="noopener noreferrer">Ver repositório de Site institucional CCU</a></li>
+            </ul>
+          </article>
+          <article id="project-jogaai" class="project-card" data-category="software-ux" aria-labelledby="project-jogaai-title" data-reveal>
+            <h3 data-i18n="projects.jogaai.title" id="project-jogaai-title">JogaAí</h3>
+            <p data-i18n="projects.jogaai.category" class="project-category">Engenharia de Software e UX</p>
+            <figure class="project-visual project-visual-placeholder" data-project-visual="jogaai">
+              <p class="visual-wordmark" aria-hidden="true">JogaAí</p>
+              <figcaption data-i18n="projects.jogaai.visualPlaceholder">Representação provisória · captura pendente.</figcaption>
+            </figure>
+            <p data-i18n="projects.jogaai.description">Projeto acadêmico de aplicativo voltado à conexão de jogadores e organização de partidas esportivas coletivas. Envolve prototipação, experiência do usuário, levantamento de requisitos e modelagem de software.</p>
+            <h4 data-i18n="projects.jogaai.technologiesTitle">Tecnologias e competências</h4>
+            <ul class="technology-list">
+              <li>Figma</li>
+              <li>UML</li>
+              <li>UX/UI</li>
+              <li data-i18n="projects.jogaai.tech.requirements">Engenharia de Requisitos</li>
+            </ul>
+          </article>
+          <article id="project-dotfiles" class="project-card" data-category="tools" aria-labelledby="project-dotfiles-title" data-reveal>
+            <h3 data-i18n="projects.dotfiles.title" id="project-dotfiles-title">Dotfiles</h3>
+            <p data-i18n="projects.dotfiles.category" class="project-category">Ferramentas</p>
+            <figure class="project-visual project-visual-placeholder" data-project-visual="dotfiles">
+              <p class="visual-wordmark" aria-hidden="true">Dotfiles</p>
+              <figcaption data-i18n="projects.dotfiles.visualPlaceholder">Representação provisória · captura pendente.</figcaption>
+            </figure>
+            <p data-i18n="projects.dotfiles.description">Configurações pessoais de ambiente Linux, incluindo personalização do Bash, configuração do tmux e script de instalação para reprodução do ambiente de desenvolvimento.</p>
+            <h4 data-i18n="projects.dotfiles.technologiesTitle">Tecnologias e competências</h4>
+            <ul class="technology-list">
+              <li>Linux</li>
+              <li>Bash</li>
+              <li>tmux</li>
+              <li>Git</li>
+              <li>Shell Scripting</li>
+            </ul>
+            <ul class="project-links">
+              <li><a data-i18n="projects.dotfiles.repositoryLink" href="https://github.com/joaoteixeirapedro/dotfiles" target="_blank" rel="noopener noreferrer">Ver repositório de Dotfiles</a></li>
+            </ul>
+          </article>
+          <article id="project-missing-semester" class="project-card" data-category="studies-ai" aria-labelledby="project-missing-semester-title" data-reveal>
+            <h3 data-i18n="projects.missing-semester.title" id="project-missing-semester-title">MIT: The Missing Semester</h3>
+            <p data-i18n="projects.missing-semester.category" class="project-category">Estudos e IA</p>
+            <figure class="project-visual project-visual-placeholder" data-project-visual="missing-semester">
+              <p class="visual-wordmark" aria-hidden="true">The Missing Semester</p>
+              <figcaption data-i18n="projects.missing-semester.visualPlaceholder">Representação provisória · captura pendente.</figcaption>
+            </figure>
+            <p data-i18n="projects.missing-semester.description">Repositório de estudos independentes e exercícios do curso The Missing Semester of Your CS Education, abordando ferramentas de linha de comando, ambiente de desenvolvimento, depuração e análise de desempenho.</p>
+            <p data-i18n="projects.missing-semester.studyNote" class="project-note">Estudo independente em andamento, sem vínculo acadêmico formal com o MIT.</p>
+            <h4 data-i18n="projects.missing-semester.technologiesTitle">Tecnologias e competências</h4>
+            <ul class="technology-list">
+              <li>Shell</li>
+              <li>Linux</li>
+              <li>Bash</li>
+              <li data-i18n="projects.missing-semester.tech.dev-tools">Ferramentas de desenvolvimento</li>
+            </ul>
+            <ul class="project-links">
+              <li><a data-i18n="projects.missing-semester.repositoryLink" href="https://github.com/joaoteixeirapedro/mit-missing-semester" target="_blank" rel="noopener noreferrer">Ver repositório de MIT: The Missing Semester</a></li>
+            </ul>
+          </article>
+          <article id="project-prompt-engineering" class="project-card" data-category="studies-ai" aria-labelledby="project-prompt-engineering-title" data-reveal>
+            <h3 data-i18n="projects.prompt-engineering.title" id="project-prompt-engineering-title">Engenharia de Prompt e Aplicações em IA</h3>
+            <p data-i18n="projects.prompt-engineering.category" class="project-category">Estudos e IA</p>
+            <figure class="project-visual project-visual-placeholder" data-project-visual="prompt-engineering">
+              <p class="visual-wordmark" aria-hidden="true" data-i18n="projects.prompt-engineering.visualTitle">Prompt / IA</p>
+              <figcaption data-i18n="projects.prompt-engineering.visualPlaceholder">Representação provisória · captura pendente.</figcaption>
+            </figure>
+            <p data-i18n="projects.prompt-engineering.description">Repositório de atividades acadêmicas sobre elaboração e avaliação de prompts, tokenização, contexto e programação assistida por inteligência artificial.</p>
+            <h4 data-i18n="projects.prompt-engineering.technologiesTitle">Tecnologias e competências</h4>
+            <ul class="technology-list">
+              <li>Python</li>
+              <li>Jupyter Notebook</li>
+              <li>Markdown</li>
+              <li data-i18n="projects.prompt-engineering.tech.generative">IA generativa</li>
+            </ul>
+            <ul class="project-links">
+              <li><a data-i18n="projects.prompt-engineering.repositoryLink" href="https://github.com/joaoteixeirapedro/engenharia_de_prompt_aplicacoes_Ai" target="_blank" rel="noopener noreferrer">Ver repositório de Engenharia de Prompt e Aplicações em IA</a></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience" aria-labelledby="experience-title" data-reveal>
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="experience.eyebrow">Trajetória profissional</p>
+          <h2 id="experience-title" data-i18n="experience.title">Experiência profissional</h2>
+        </div>
+        <ol class="experience-list">
+          <li class="experience-item"><article aria-labelledby="experience-interpreter-title">
+              <h3 data-i18n="experience.interpreter.title" id="experience-interpreter-title">Intérprete Médico — Português e Inglês</h3>
+              <ul>
+                <li data-i18n="experience.interpreter.responsibility1">Comunicação técnica em ambiente internacional.</li>
+                <li data-i18n="experience.interpreter.responsibility2">Interpretação bilíngue.</li>
+                <li data-i18n="experience.interpreter.responsibility3">Resolução de problemas em tempo real.</li>
+              </ul>
+          </article></li>
+          <li class="experience-item"><article aria-labelledby="experience-support-title">
+              <h3 data-i18n="experience.support.title" id="experience-support-title">Operador de Teleatendimento</h3>
+              <ul>
+                <li data-i18n="experience.support.responsibility1">Atendimento e suporte a usuários.</li>
+                <li data-i18n="experience.support.responsibility2">Atualização de sistemas.</li>
+                <li data-i18n="experience.support.responsibility3">Manutenção de registros.</li>
+              </ul>
+          </article></li>
+        </ol>
+      </section>
+
+      <section id="education" class="section education" aria-labelledby="education-title" data-reveal>
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="education.eyebrow">Aprendizado contínuo</p>
+          <h2 id="education-title" data-i18n="education.title">Formação acadêmica</h2>
+        </div>
+        <div class="education-content">
+          <article class="education-item" aria-labelledby="degree-title">
+            <h3 id="degree-title" data-i18n="education.degree">Bacharelado em Engenharia de Software</h3>
+            <p data-i18n="education.institution">Centro Universitário do Distrito Federal — UDF.</p>
+            <p class="education-period"><time datetime="2026">2026</time><span data-i18n="education.present"> — Presente</span></p>
+          </article>
+          <div class="complementary-studies">
+            <h3 data-i18n="education.additionalTitle">Estudos complementares</h3>
+            <article class="education-item" aria-labelledby="independent-study-title">
+              <h4 id="independent-study-title">The Missing Semester of Your CS Education — MIT</h4>
+              <p data-i18n="education.independentDescription">Estudos independentes em ferramentas de desenvolvimento.</p>
+              <p data-i18n="education.independentStatus">Em andamento. Sem vínculo acadêmico formal com o MIT.</p>
+            </article>
+          </div>
+          <div class="languages">
+            <h3 data-i18n="education.languagesTitle">Idiomas</h3>
+            <ul>
+              <li data-i18n="education.portuguese">Português — Nativo.</li>
+              <li data-i18n="education.english">Inglês — C1 (Avançado).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact" aria-labelledby="contact-title" data-reveal>
+        <div class="contact-intro section-header">
+          <p class="section-eyebrow" data-i18n="contact.eyebrow">Contato</p>
+          <h2 id="contact-title" data-i18n="contact.title">Vamos conversar?</h2>
+          <p data-i18n="contact.description">Estou aberto a oportunidades de estágio, projetos e conexões profissionais na área de tecnologia.</p>
+        </div>
+        <div class="contact-actions">
+          <address class="contact-links">
+            <ul>
+              <li><a href="https://github.com/joaoteixeirapedro" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/joãopedroteixeira002/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="mailto:joaopedro611@hotmail.com" id="contact-email">joaopedro611@hotmail.com</a></li>
+            </ul>
+          </address>
+          <button type="button" data-copy-email="joaopedro611@hotmail.com" aria-describedby="copy-note" disabled data-i18n="contact.copyButton">Copiar endereço de e-mail</button>
+          <p id="copy-note" data-i18n="contact.copyNote">Você também pode selecionar o endereço e copiá-lo manualmente ou abrir o link de e-mail.</p>
+          <p id="copy-status" class="copy-status" role="status" aria-live="polite" aria-atomic="true" data-copy-status></p>
+          <a class="button button-secondary" href="assets/resume-pt.pdf" download="curriculo-joao-pedro-pt.pdf" hreflang="pt-BR" type="application/pdf" data-resume-link data-i18n="contact.resumeButton">Baixar currículo em português (PDF)</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><span data-i18n="footer.copyright">© </span><span id="current-year" data-current-year>2026</span> · João Pedro Teixeira.</p>
+      <p data-i18n="footer.technology">Desenvolvido com HTML, CSS e JavaScript.</p>
+      <a href="#home" data-i18n="footer.backToTop">Voltar ao início</a>
+      <ul class="social-links">
+        <li><a href="https://github.com/joaoteixeirapedro" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/joãopedroteixeira002/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>

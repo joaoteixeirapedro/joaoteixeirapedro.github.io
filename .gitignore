@@ -1,0 +1,25 @@
+# Local configuration and generated verification files
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+~$*
+__pycache__/
+.venv/
+node_modules/
+tmp/
+.tools/
+
+# Private originals must never be published
+curriculo-joao-pedro*.pdf
+eudeterno*.jpeg
+eudeterno*.jpg
+originals/
+private/
