@@ -145,8 +145,7 @@ O conjunto revisado não contém telefone pessoal, originais, credenciais ou rec
 
 Permanecem pendentes currículo inglês, capturas reais de quatro projetos e referência CCU de maior resolução. LinkedIn retornou 999 na auditoria, resultado inconclusivo. As limitações de navegador e desempenho constam no relatório. PT/EN compartilham URL e dependem de JavaScript; a indexação independente do inglês não é garantida. Não existem rotas ou hreflang fictícios.
 
-As cinco etapas foram concluídas: fundação, identidade visual, interatividade, auditoria e publicação com documentação e testes em produção. Ferramentas de IA apoiaram planejamento, implementação, documentação e testes. A apresentação acadêmica exige compreensão e demonstração do código pelo estudante.
-
+As cinco etapas foram concluídas: fundação, identidade visual, interatividade, auditoria e publicação com documentação e testes em produção. Ferramentas de IA apoiaram planejamento, implementação, documentação e testes. 
 ## Autor
 
 João Pedro Teixeira — [GitHub](https://github.com/joaoteixeirapedro) · [LinkedIn](https://www.linkedin.com/in/joãopedroteixeira002/).
