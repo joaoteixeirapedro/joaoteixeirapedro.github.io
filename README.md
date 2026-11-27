@@ -2,7 +2,7 @@
 
 Portfólio profissional pessoal de um estudante de Engenharia de Software da UDF, em Brasília, voltado a oportunidades de estágio. Projeto final da disciplina de Desenvolvimento Front-End.
 
-**Estado: versão local preparada; publicação não confirmada.** O endereço pretendido é `https://joaoteixeirapedro.github.io/`. Criação do repositório e configuração do Pages aguardam autenticação no navegador. Consulte [o registro da publicação](docs/publication.md).
+**Publicado em 27/11/2026:** [abrir o portfólio](https://joaoteixeirapedro.github.io/) · [repositório público](https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io). GitHub Pages confirmado em main, pasta raiz, com HTTPS obrigatório e implantação bem-sucedida. Consulte [o registro da publicação](docs/publication.md).
 
 ## Tecnologias e funcionalidades
 
@@ -62,7 +62,7 @@ python -m http.server 8000
 
 Abra [localhost:8000](http://localhost:8000/). Encerre com Ctrl+C. O servidor é opcional para a visualização básica do index.html, mas recomendado para reproduzir HTTP e testar APIs. Clipboard depende de permissões e contexto seguro; em caso de falha, o e-mail continua selecionável.
 
-Após a criação confirmada do repositório remoto, obtenha uma nova cópia por:
+Para obter uma nova cópia:
 
 ```sh
 git clone https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io.git
@@ -82,6 +82,8 @@ Auditoria local de 27/11/2026 com Chrome/Chromium, Lighthouse 13.6.0, axe-core 4
 | Mobile EN | 99 | 100 | 100 | 100 |
 
 São resultados de laboratório anteriores à publicação, não métricas de produção. LCP mobile variou entre aproximadamente 1,22 e 3,04s; a referência de 2,5s não foi atingida em todas as amostras. HTML com zero erros/avisos e sete auditorias axe sem violações nos estados medidos. Pontuações automatizadas não certificam conformidade integral WCAG.
+
+Na URL pública, em 27/11/2026, Lighthouse mediu Performance **100 desktop / 99 mobile** em português; Accessibility, Best Practices e SEO ficaram em 100 nos dois perfis. LCP foi 0,569s / 1,179s e CLS 0,0323 / 0,0283. São amostras de laboratório sobre produção, sem garantia de desempenho real contínuo. Inglês foi validado funcionalmente em produção; não houve medição Lighthouse EN nesta entrega. [Resultados de produção e limites](docs/publication.md).
 
 Foram testadas 18 larguras entre 320 e 1920 CSS pixels, nos dois idiomas, totalizando 52 estados. Teclado, foco, menu, filtros, persistência, clipboard, fallback sem scripts, recursos e privacidade foram verificados. Firefox/Safari, dispositivos físicos, leitor de tela e zoom nativo permanecem sem validação. file:// foi bloqueado pela ferramenta; a validação efetiva usou HTTP.
 
@@ -143,7 +145,7 @@ O conjunto revisado não contém telefone pessoal, originais, credenciais ou rec
 
 Permanecem pendentes currículo inglês, capturas reais de quatro projetos e referência CCU de maior resolução. LinkedIn retornou 999 na auditoria, resultado inconclusivo. As limitações de navegador e desempenho constam no relatório. PT/EN compartilham URL e dependem de JavaScript; a indexação independente do inglês não é garantida. Não existem rotas ou hreflang fictícios.
 
-As etapas de fundação, identidade visual, interatividade e auditoria foram concluídas. A etapa 5 está preparada localmente e depende da configuração remota e da verificação em produção. Ferramentas de IA apoiaram planejamento, implementação, documentação e testes. A apresentação acadêmica exige compreensão e demonstração do código pelo estudante.
+As cinco etapas foram concluídas: fundação, identidade visual, interatividade, auditoria e publicação com documentação e testes em produção. Ferramentas de IA apoiaram planejamento, implementação, documentação e testes. A apresentação acadêmica exige compreensão e demonstração do código pelo estudante.
 
 ## Autor
 

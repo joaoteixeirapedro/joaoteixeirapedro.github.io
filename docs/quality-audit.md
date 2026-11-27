@@ -226,4 +226,14 @@ Sem problemas críticos ou de alta severidade conhecidos após as correções. A
 - Currículo inglês, capturas de quatro projetos e referência CCU de maior resolução permanecem pendentes, sem links falsos ou conteúdo inacessível por isso.
 - Confirmar conteúdo final, URL pública e metadados associados somente na etapa 5. A indexação separada dos idiomas não é garantida pela arquitetura de URL única.
 
-Não há declaração de conformidade integral com WCAG nem garantia de desempenho em produção. Nenhuma publicação foi realizada.
+Não há declaração de conformidade integral com WCAG nem garantia de desempenho em produção. Nenhuma publicação foi realizada durante a etapa 4.
+
+## Complemento — publicação da etapa 5
+
+Em 27/11/2026, o [portfólio](https://joaoteixeirapedro.github.io/) foi publicado no [repositório público](https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io), com Pages em main, raiz e HTTPS obrigatório. A implantação inicial do commit 37e2634 foi concluída com sucesso; os testes HTTP e de navegador confirmaram disponibilidade.
+
+Quatorze recursos públicos retornaram 200 e corresponderam aos arquivos revisados. PT/EN foram testados em 320, 390, 768, 1024 e 1440px, sem overflow; menu, filtros, persistência, navegação, ano, fontes, imagens e download do PDF foram verificados. Console observado sem erros/avisos. A Promise de clipboard resolveu com feedback de sucesso, mas a leitura do clipboard pela ferramenta retornou vazio; o conteúdo efetivamente copiado não foi confirmado nesta verificação de produção. Sete links externos responderam 200; LinkedIn continuou em 999, inconclusivo.
+
+Lighthouse 13.6.0 na URL HTTPS, em português e com perfis novos: desktop P/A/BP/SEO 100/100/100/100, LCP 0,569s, CLS 0,0323, FCP 0,489s e TBT 0ms; mobile 99/100/100/100, LCP/FCP 1,179s, CLS 0,0283 e TBT 97ms. São amostras de laboratório sobre produção, sem garantia de Core Web Vitals para usuários reais. Inglês passou nos testes funcionais, mas não recebeu Lighthouse em produção: a CLI usada iniciou perfis novos no idioma padrão e não foi configurada para preservar a preferência EN. Não se reutilizam os números locais como medições EN públicas.
+
+Relatórios JSON/HTML, verificação HTTP e capturas reais estão em tmp/production/, ignorado e fora da publicação. [Registro final, implantação e limitações](publication.md).

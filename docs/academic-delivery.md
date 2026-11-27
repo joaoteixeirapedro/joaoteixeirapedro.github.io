@@ -14,12 +14,12 @@ Aplicar HTML, CSS e JavaScript na criação de um portfólio responsivo e organi
 | Requisito do professor | Implementação | Evidência | Estado |
 |---|---|---|---|
 | Site portfólio | Página única com apresentação, competências, seis projetos, experiência, formação e contato | [index.html](../index.html) | Implementado |
-| Hospedagem no GitHub Pages | Site pessoal previsto em joaoteixeirapedro.github.io, main, raiz | [Registro da publicação](publication.md) | Pendente de autenticação e implantação; URL ainda não verificada |
+| Hospedagem no GitHub Pages | Site pessoal publicado, main, raiz e HTTPS | [Portfólio verificado](https://joaoteixeirapedro.github.io/), [registro](publication.md) | Concluído em 27/11/2026 |
 | HTML, CSS e JavaScript | Aplicação estática sem frameworks | [HTML](../index.html), [CSS](../css/style.css), [JavaScript](../js/main.js) | Implementado |
 | Responsividade móvel | Mobile first, Flexbox, Grid e media queries | [CSS responsivo](../css/responsive.css), [auditoria](quality-audit.md) | Validado localmente nos estados documentados |
 | Arquitetura organizada | Separação entre conteúdo, estilos, interações, imagens, documentos e ferramentas | [Arquitetura no README](../README.md#arquitetura) | Implementado |
 
-O requisito de hospedagem não é considerado concluído por existir configuração local ou endereço planejado.
+O requisito de hospedagem foi confirmado pela implantação bem-sucedida do Pages e pelo carregamento efetivo da URL HTTPS, além dos testes dos recursos e funcionalidades publicados.
 
 ## Funcionalidades e decisões técnicas
 
@@ -39,7 +39,7 @@ Lighthouse local da etapa 4: Performance desktop PT/EN 100/100, mobile PT/EN 93/
 2. Identidade visual: CSS, tipografia local, tokens, componentes e composição responsiva.
 3. Interatividade: idiomas, persistência, menu, filtros, navegação ativa, clipboard, animações e ano.
 4. Auditoria: diagnóstico, correções de acessibilidade, foco, fontes e layout; reexecução e documentação dos testes.
-5. Entrega: revisão de arquivos públicos, SEO para o endereço pretendido, documentação e preparação Git. Criação remota, Pages e testes de produção ainda aguardam autenticação.
+5. Entrega: revisão dos arquivos públicos, SEO, documentação, commit e envio ao repositório público. GitHub Pages confirmado em main, raiz, com HTTPS e implantação bem-sucedida; recursos, funcionalidades e responsividade testados em produção.
 
 Ferramentas de inteligência artificial apoiaram planejamento, implementação, revisão, documentação e testes. O registro não atribui ao estudante trabalho independente que não tenha sido demonstrado. Este documento auxilia a apresentação e não substitui a compreensão do código.
 
@@ -49,6 +49,13 @@ Demonstrar a estrutura HTML, um layout Grid/Flexbox e seus breakpoints; alternar
 
 ## Links de entrega
 
-Publicação ainda não confirmada. Os links públicos definitivos serão registrados somente após implantação e verificação da URL. Destinos pretendidos: `https://joaoteixeirapedro.github.io/` e `https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io`.
+Publicação confirmada em 27/11/2026:
+
+- [Portfólio público em HTTPS](https://joaoteixeirapedro.github.io/).
+- [Repositório público](https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io).
+- [Documentação técnica](https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io/blob/main/README.md).
+- [Relatório de qualidade](https://github.com/joaoteixeirapedro/joaoteixeirapedro.github.io/blob/main/docs/quality-audit.md).
+
+Em produção: Chrome/Chromium, PT/EN em 320, 390, 768, 1024 e 1440px sem overflow observado. Recursos públicos e PDF disponíveis, menu, filtros, idiomas e persistência funcionais, console sem erros observados. Lighthouse PT: Performance 100 desktop / 99 mobile e demais categorias 100 nos dois perfis. Clipboard retornou sucesso, mas a leitura do conteúdo pela ferramenta foi inconclusiva. [Medições e limitações](publication.md).
 
 Documentação disponível localmente: [README](../README.md), [qualidade](quality-audit.md) e [publicação](publication.md).

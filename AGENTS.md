@@ -9,6 +9,7 @@ Portfólio profissional de João Pedro Teixeira e projeto final de Desenvolvimen
 - SEO usa https://joaoteixeirapedro.github.io/: canonical, og:url, retrato real como og:image, robots.txt e sitemap.xml de URL única. Preservar a internacionalização, sem rotas fictícias ou build obrigatório.
 - Revisar todos os arquivos destinados a main, inclusive documentos e ferramentas, sem caminhos absolutos locais, originais, segredos ou tmp. As licenças OFL e o currículo público revisado devem acompanhar a entrega.
 - docs/academic-delivery.md registra requisitos e uso de IA com transparência. Distinguir métricas locais de testes em produção.
+- Publicação confirmada em 27/11/2026 na URL principal, após criação do repositório e push de main. Pages usa Deploy from a branch, main, raiz, HTTPS obrigatório. README, academic-delivery e publication contêm os links verificados. Atualizações devem preservar essa configuração e verificar nova implantação; não recriar o repositório.
 
 Antes de modificar arquivos, inspecione o projeto, leia este documento e o README. Preserve funcionalidades, conteúdo confirmado, acessibilidade e links existentes. Respeite a etapa solicitada pelo usuário.
 
